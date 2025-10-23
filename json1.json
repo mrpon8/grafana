@@ -1,0 +1,1436 @@
+  {
+    "id": "bfc8b955-d3eb-4696-4164-a2dbf2b973f7",
+    "type": "malware-detected",
+    "name": "Malware Detected",
+    "source": "S1",
+    "description": "Endpoint Protection incident: Malware detected",
+    "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+    "status": "closed",
+    "findings": [
+      {
+        "findingId": "1be66cf5-ff50-56c0-b3cf-72e0531e5ee0",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2322028336655775361",
+          "hostname": "MYLCCCZQW3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "CCCZQW3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "close",
+            "name": "mitigated",
+            "createdAt": "2025-10-15T17:55:35.224Z",
+            "data": {
+              "mitigations": [
+                {
+                  "action": "quarantine",
+                  "status": "success",
+                  "lastUpdate": "2025-10-15T17:50:25.928368Z",
+                  "mitigationEndedAt": "2025-10-15T17:50:25.687000Z",
+                  "mitigationStartedAt": "2025-10-15T17:50:25.687000Z"
+                },
+                {
+                  "action": "kill",
+                  "status": "success",
+                  "lastUpdate": "2025-10-15T17:50:25.727209Z",
+                  "mitigationEndedAt": "2025-10-15T17:50:25.713949Z",
+                  "mitigationStartedAt": "2025-10-15T17:50:25.713947Z"
+                }
+              ],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "mitigated"
+            }
+          },
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-15T17:44:00.479Z",
+            "data": {
+              "sha1": "868edb031eada126bc78adfb782680eec5d49738",
+              "filePath": "\\Device\\HarddiskVolume3\\Users\\pjasso\\Downloads\\Hirens.BootCD.15.2\\HBCDCustomizer.exe",
+              "threatId": "2326340854174609918",
+              "indicators": [
+                {
+                  "tactics": [],
+                  "category": "General",
+                  "description": "This is a VisualBasic 6 executable"
+                },
+                {
+                  "tactics": [],
+                  "category": "Hiding/Stealthiness",
+                  "description": "The majority of sections in this PE have high entropy, a sign of obfuscation or packing"
+                },
+                {
+                  "tactics": [],
+                  "category": "Packer",
+                  "description": "This binary was packed with UPX"
+                }
+              ],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-15T17:44:00.476Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-15T17:44:00.479Z",
+              "detectionEngines": [
+                "On-Write Static AI"
+              ],
+              "originatorProcess": "explorer.exe",
+              "identificationType": "static",
+              "threatIdentifiedAt": "2025-10-15T17:44:00.376Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-15T17:55:36.509Z",
+        "createdAt": "2025-10-15T17:44:00.479Z",
+        "detectedAt": "2025-10-15T17:44:00.376Z"
+      }
+    ],
+    "responses": [],
+    "events": [
+      {
+        "type": "INVESTIGATION_STARTED",
+        "user": null,
+        "createdAt": "2025-10-15T17:51:26.747Z",
+        "createdByUser": null,
+        "payload": null
+      },
+      {
+        "type": "INVESTIGATION_FINISHED",
+        "user": null,
+        "createdAt": "2025-10-15T17:56:13.290Z",
+        "createdByUser": null,
+        "payload": {
+          "summary": "Case considered a true positive, but SentinelOne quarantined the file HBCDCustomizer.exe, which was marked as malicious by 11 out of 72 scanners.",
+          "verdict": "true-positive"
+        }
+      }
+    ],
+    "availableResponseTypes": [
+      "ISOLATE_DEVICE"
+    ],
+    "createdAt": "2025-10-15T17:50:54.253Z",
+    "updatedAt": "2025-10-15T18:16:25.467Z",
+    "closedAt": "2025-10-15T18:16:25.465Z",
+    "closedBy": {
+      "id": "06739ce4-cf4d-4192-b0ac-7f6a22459bc7",
+      "givenName": "Felipe de Jesus",
+      "familyName": "Carreón Pérez",
+      "displayName": "Felipe Carreón",
+      "isActive": true
+    },
+    "verdict": "true-positive",
+    "closeReason": null,
+    "incidentIoId": "01K7MFY5RD0T0P8X9FKFNRQQJN",
+    "aiInvestigationReportBlobName": null,
+    "user": null,
+    "device": {
+      "id": "2322028336655775361",
+      "hostname": "MYLCCCZQW3",
+      "agentType": "SENTINEL_ONE",
+      "serialNumber": "CCCZQW3",
+      "isManagedThirdPartyIntegration": true
+    },
+    "mdrStatus": "Investigation Finished",
+    "aiReportStatus": "NOT_AVAILABLE",
+    "aiReportBlobName": null
+  },
+  {
+    "id": "6944a133-11cd-0205-bfd8-fe2dfaa8d66d",
+    "type": "malware-detected",
+    "name": "Malware Detected",
+    "source": "S1",
+    "description": "Endpoint Protection incident: Malware detected",
+    "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+    "status": "closed",
+    "findings": [
+      {
+        "findingId": "52fbf788-0ddd-535c-ad0e-d0985396fb88",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2322028336655775361",
+          "hostname": "MYLCCCZQW3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "CCCZQW3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "close",
+            "name": "not_mitigated",
+            "createdAt": "2025-10-11T02:20:42.874Z",
+            "data": {
+              "mitigations": [],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated"
+            }
+          },
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-11T01:55:58.706Z",
+            "data": {
+              "sha1": "763499b37aacd317e7d2f512872f9ed719aacae1",
+              "filePath": "\\Device\\HarddiskVolume3\\Users\\pjasso\\AppData\\Local\\Temp\\Advanced Port Scanner 2\\advanced_port_scanner.exe",
+              "threatId": "2322964592366720426",
+              "indicators": [],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "FAMATECH CORP.",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-11T01:55:58.703Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-11T01:55:58.706Z",
+              "detectionEngines": [
+                "SentinelOne Cloud"
+              ],
+              "originatorProcess": "Advanced_Port_Scanner_2.5.3869.tmp",
+              "identificationType": "static",
+              "threatIdentifiedAt": "2025-10-11T01:55:58.617Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-11T02:20:44.510Z",
+        "createdAt": "2025-10-11T01:55:58.706Z",
+        "detectedAt": "2025-10-11T01:55:58.617Z"
+      },
+      {
+        "findingId": "739e6859-5d22-52c0-9ca1-76cf049e10cb",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2322028336655775361",
+          "hostname": "MYLCCCZQW3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "CCCZQW3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-11T01:55:53.693Z",
+            "data": {
+              "sha1": "3477a173e2c1005a81d042802ab0f22cc12a4d55",
+              "filePath": "\\Device\\HarddiskVolume3\\Users\\pjasso\\Downloads\\Advanced_Port_Scanner_2.5.3869.exe",
+              "threatId": "2322964550314628475",
+              "indicators": [
+                {
+                  "tactics": [
+                    {
+                      "name": "Discovery",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1135/"
+                      ],
+                      "source": "MITRE"
+                    },
+                    {
+                      "name": "Lateral Movement",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1021/002/",
+                        "https://attack.mitre.org/techniques/T1550/002/"
+                      ],
+                      "source": "MITRE"
+                    },
+                    {
+                      "name": "Defense Evasion",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1550/002/"
+                      ],
+                      "source": "MITRE"
+                    }
+                  ],
+                  "category": "Evasion",
+                  "description": "Suspicious SMB activity was detected"
+                },
+                {
+                  "tactics": [
+                    {
+                      "name": "Discovery",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1087/",
+                        "https://attack.mitre.org/techniques/T1010/",
+                        "https://attack.mitre.org/techniques/T1217/",
+                        "https://attack.mitre.org/techniques/T1652/",
+                        "https://attack.mitre.org/techniques/T1083/",
+                        "https://attack.mitre.org/techniques/T1615/",
+                        "https://attack.mitre.org/techniques/T1654/",
+                        "https://attack.mitre.org/techniques/T1046/",
+                        "https://attack.mitre.org/techniques/T1135/",
+                        "https://attack.mitre.org/techniques/T1201/",
+                        "https://attack.mitre.org/techniques/T1120/",
+                        "https://attack.mitre.org/techniques/T1069/",
+                        "https://attack.mitre.org/techniques/T1057/",
+                        "https://attack.mitre.org/techniques/T1012/",
+                        "https://attack.mitre.org/techniques/T1518/",
+                        "https://attack.mitre.org/techniques/T1082/",
+                        "https://attack.mitre.org/techniques/T1614/",
+                        "https://attack.mitre.org/techniques/T1016/",
+                        "https://attack.mitre.org/techniques/T1049/",
+                        "https://attack.mitre.org/techniques/T1033/",
+                        "https://attack.mitre.org/techniques/T1007/",
+                        "https://attack.mitre.org/techniques/T1124/",
+                        "https://attack.mitre.org/techniques/T1673/",
+                        "https://attack.mitre.org/techniques/T1018/",
+                        "https://attack.mitre.org/techniques/T1482/"
+                      ],
+                      "source": "MITRE"
+                    }
+                  ],
+                  "category": "Infostealer",
+                  "description": "Detected malicious discovery operations by AI model"
+                },
+                {
+                  "tactics": [
+                    {
+                      "name": "Command and Control",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1132/"
+                      ],
+                      "source": "MITRE"
+                    },
+                    {
+                      "name": "Defense Evasion",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1027/",
+                        "https://attack.mitre.org/techniques/T1480/001/"
+                      ],
+                      "source": "MITRE"
+                    }
+                  ],
+                  "category": "Evasion",
+                  "description": "Process executed with PE file embedded in recource"
+                },
+                {
+                  "tactics": [
+                    {
+                      "name": "Defense Evasion",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1027/",
+                        "https://attack.mitre.org/techniques/T1480/001/"
+                      ],
+                      "source": "MITRE"
+                    }
+                  ],
+                  "category": "Packer",
+                  "description": "Process suspicious as packed"
+                },
+                {
+                  "tactics": [],
+                  "category": "General",
+                  "description": "Detected by the Static Engine"
+                }
+              ],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "FAMATECH CORP.",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-11T02:00:01.151Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-11T01:55:53.693Z",
+              "detectionEngines": [
+                "SentinelOne Cloud"
+              ],
+              "originatorProcess": "msedge.exe",
+              "identificationType": "dynamic",
+              "threatIdentifiedAt": "2025-10-11T01:55:53.587Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          },
+          {
+            "eventType": "close",
+            "name": "mitigated",
+            "createdAt": "2025-10-13T10:30:42.138Z",
+            "data": {
+              "mitigations": [
+                {
+                  "action": "kill",
+                  "status": "success",
+                  "lastUpdate": "2025-10-13T09:34:25.191385Z",
+                  "mitigationEndedAt": "2025-10-13T09:34:25.173000Z",
+                  "mitigationStartedAt": "2025-10-13T09:34:25.173000Z"
+                },
+                {
+                  "action": "quarantine",
+                  "status": "success",
+                  "lastUpdate": "2025-10-13T09:34:25.661945Z",
+                  "mitigationEndedAt": "2025-10-13T09:34:25.789000Z",
+                  "mitigationStartedAt": "2025-10-13T09:34:25.196000Z"
+                }
+              ],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "mitigated"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-13T10:30:43.798Z",
+        "createdAt": "2025-10-11T01:55:53.693Z",
+        "detectedAt": "2025-10-11T01:55:53.587Z"
+      },
+      {
+        "findingId": "a1e98e55-6525-591e-8c8f-ae76d1552faf",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2322028336655775361",
+          "hostname": "MYLCCCZQW3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "CCCZQW3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "close",
+            "name": "not_mitigated",
+            "createdAt": "2025-10-13T10:20:33.208Z",
+            "data": {
+              "mitigations": [],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated"
+            }
+          },
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-11T21:41:30.579Z",
+            "data": {
+              "sha1": "95707f53c7651c51a0595ae075b66a5448598865",
+              "filePath": "\\Device\\HarddiskVolume3\\Windows\\System32\\wpbbin.exe",
+              "threatId": "2323561289766009317",
+              "indicators": [
+                {
+                  "tactics": [
+                    {
+                      "name": "Persistence",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1546/011/"
+                      ],
+                      "source": "MITRE"
+                    },
+                    {
+                      "name": "Privilege Escalation",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1546/011/"
+                      ],
+                      "source": "MITRE"
+                    }
+                  ],
+                  "category": "Persistence",
+                  "description": "Process loaded unknown shim module"
+                },
+                {
+                  "tactics": [],
+                  "category": "General",
+                  "description": "Detected by the Static Engine"
+                },
+                {
+                  "tactics": [
+                    {
+                      "name": "Privilege Escalation",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1543/003/",
+                        "https://attack.mitre.org/techniques/T1547/001/",
+                        "https://attack.mitre.org/techniques/T1546/"
+                      ],
+                      "source": "MITRE"
+                    },
+                    {
+                      "name": "Persistence",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1543/003/",
+                        "https://attack.mitre.org/techniques/T1547/001/",
+                        "https://attack.mitre.org/techniques/T1546/",
+                        "https://attack.mitre.org/techniques/T1569/002/"
+                      ],
+                      "source": "MITRE"
+                    },
+                    {
+                      "name": "Execution",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1569/002/"
+                      ],
+                      "source": "MITRE"
+                    }
+                  ],
+                  "category": "Persistence",
+                  "description": "Application registered itself to become persistent via service"
+                },
+                {
+                  "tactics": [
+                    {
+                      "name": "Privilege Escalation",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1543/003/",
+                        "https://attack.mitre.org/techniques/T1547/001/",
+                        "https://attack.mitre.org/techniques/T1546/"
+                      ],
+                      "source": "MITRE"
+                    },
+                    {
+                      "name": "Persistence",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1543/003/",
+                        "https://attack.mitre.org/techniques/T1547/001/",
+                        "https://attack.mitre.org/techniques/T1546/"
+                      ],
+                      "source": "MITRE"
+                    }
+                  ],
+                  "category": "Persistence",
+                  "description": "Service configuration changed through non-default executable"
+                }
+              ],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "ABSOLUTE SOFTWARE CORPORATION",
+              "threatSeverity": "High",
+              "threatUpdateAt": "2025-10-11T21:41:41.149Z",
+              "confidenceLevel": "medium",
+              "threatCreatedAt": "2025-10-11T21:41:30.579Z",
+              "detectionEngines": [
+                "On-Write Static AI - Suspicious"
+              ],
+              "originatorProcess": "smss.exe",
+              "identificationType": "dynamic",
+              "threatIdentifiedAt": "2025-10-11T21:41:26.013Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-13T10:20:34.729Z",
+        "createdAt": "2025-10-11T21:41:30.579Z",
+        "detectedAt": "2025-10-11T21:41:26.013Z"
+      },
+      {
+        "findingId": "a6378ea1-0c53-52fe-80b3-8c875abc0e81",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2322028336655775361",
+          "hostname": "MYLCCCZQW3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "CCCZQW3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-11T01:55:45.824Z",
+            "data": {
+              "sha1": "3477a173e2c1005a81d042802ab0f22cc12a4d55",
+              "filePath": "\\Device\\HarddiskVolume3\\Users\\pjasso\\Downloads\\Advanced_Port_Scanner_2.5.3869.exe",
+              "threatId": "2322964484304672085",
+              "indicators": [],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-11T01:55:45.819Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-11T01:55:45.824Z",
+              "detectionEngines": [
+                "SentinelOne Cloud"
+              ],
+              "originatorProcess": "msedge.exe",
+              "identificationType": "static",
+              "threatIdentifiedAt": "2025-10-11T01:55:45.717Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          },
+          {
+            "eventType": "close",
+            "name": "mitigated",
+            "createdAt": "2025-10-13T10:30:42.139Z",
+            "data": {
+              "mitigations": [
+                {
+                  "action": "kill",
+                  "status": "success",
+                  "lastUpdate": "2025-10-13T09:34:24.832923Z",
+                  "mitigationEndedAt": "2025-10-13T09:34:24.823885Z",
+                  "mitigationStartedAt": "2025-10-13T09:34:24.823884Z"
+                },
+                {
+                  "action": "quarantine",
+                  "status": "success",
+                  "lastUpdate": "2025-10-13T09:34:25.029018Z",
+                  "mitigationEndedAt": "2025-10-13T09:34:25.164000Z",
+                  "mitigationStartedAt": "2025-10-13T09:34:25.164000Z"
+                }
+              ],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "mitigated"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-13T10:30:44.053Z",
+        "createdAt": "2025-10-11T01:55:45.824Z",
+        "detectedAt": "2025-10-11T01:55:45.717Z"
+      }
+    ],
+    "responses": [],
+    "events": [
+      {
+        "type": "INVESTIGATION_STARTED",
+        "user": null,
+        "createdAt": "2025-10-11T02:04:30.308Z",
+        "createdByUser": null,
+        "payload": null
+      },
+      {
+        "type": "INVESTIGATION_FINISHED",
+        "user": null,
+        "createdAt": "2025-10-12T14:18:35.497Z",
+        "createdByUser": null,
+        "payload": {
+          "summary": "We received an incident regarding the execution of advanced_port_scanner.exe on the host MYLCCCZQW3 for the user Pjasso. Based on the file hash we see that the file is legitimate. This tool is commonly used for network troubleshooting. For MSP confirmation intercom ticket was sent, as no reply it was escalated to their customer side. We will proceed to close this case.",
+          "verdict": "true-positive"
+        }
+      }
+    ],
+    "availableResponseTypes": [
+      "ISOLATE_DEVICE"
+    ],
+    "createdAt": "2025-10-11T02:01:11.526Z",
+    "updatedAt": "2025-10-13T16:02:35.611Z",
+    "closedAt": "2025-10-13T16:02:35.609Z",
+    "closedBy": {
+      "id": "06739ce4-cf4d-4192-b0ac-7f6a22459bc7",
+      "givenName": "Felipe de Jesus",
+      "familyName": "Carreón Pérez",
+      "displayName": "Felipe Carreón",
+      "isActive": true
+    },
+    "verdict": "true-positive",
+    "closeReason": null,
+    "incidentIoId": "01K78G0AD5VG1PHYBQB5Q59YMY",
+    "aiInvestigationReportBlobName": null,
+    "user": null,
+    "device": {
+      "id": "2322028336655775361",
+      "hostname": "MYLCCCZQW3",
+      "agentType": "SENTINEL_ONE",
+      "serialNumber": "CCCZQW3",
+      "isManagedThirdPartyIntegration": true
+    },
+    "mdrStatus": "Investigation Finished",
+    "aiReportStatus": "NOT_AVAILABLE",
+    "aiReportBlobName": null
+  },
+  {
+    "id": "34d701ab-0618-7fa3-7759-48a3d2471117",
+    "type": "malware-detected",
+    "name": "Malware Detected",
+    "source": "S1",
+    "description": "Endpoint Protection incident: Malware detected",
+    "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+    "status": "closed",
+    "findings": [
+      {
+        "findingId": "a8a05263-03d5-548e-849e-395e76c72b21",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2322749907889243641",
+          "hostname": "MYLGC6WFS3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "GC6WFS3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-10T19:29:03.009Z",
+            "data": {
+              "sha1": "6c4ac445bbe45dd03d376659fe91ce9cb72e538e",
+              "filePath": "\\Device\\HarddiskVolume3\\ProgramData\\ProvidersMouse\\JbjectBrumework\\usrabslftGlwf.dll",
+              "threatId": "2322769844984866477",
+              "indicators": [
+                {
+                  "tactics": [],
+                  "category": "Discovery",
+                  "description": "File can list files on Windows"
+                },
+                {
+                  "tactics": [],
+                  "category": "Impact",
+                  "description": "File can delete files"
+                },
+                {
+                  "tactics": [],
+                  "category": "Persistence",
+                  "description": "File can copy files"
+                },
+                {
+                  "tactics": [],
+                  "category": "Discovery",
+                  "description": "File can retrieve common file paths"
+                },
+                {
+                  "tactics": [],
+                  "category": "General",
+                  "description": "File was compiled to the .NET platform"
+                },
+                {
+                  "tactics": [],
+                  "category": "Exploitation",
+                  "description": "File can manipulate unmanaged memory in .NET"
+                },
+                {
+                  "tactics": [],
+                  "category": "Execution",
+                  "description": "File can terminate processes"
+                },
+                {
+                  "tactics": [],
+                  "category": "General",
+                  "description": "File can delete directories"
+                }
+              ],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-10T19:29:03.006Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-10T19:29:03.009Z",
+              "detectionEngines": [
+                "On-Write Static AI"
+              ],
+              "originatorProcess": null,
+              "identificationType": "static",
+              "threatIdentifiedAt": "2025-10-10T19:29:02.891Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          },
+          {
+            "eventType": "close",
+            "name": "not_mitigated",
+            "createdAt": "2025-10-10T19:35:34.778Z",
+            "data": {
+              "mitigations": [],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-10T19:35:37.043Z",
+        "createdAt": "2025-10-10T19:29:03.009Z",
+        "detectedAt": "2025-10-10T19:29:02.891Z"
+      }
+    ],
+    "responses": [],
+    "events": [
+      {
+        "type": "INVESTIGATION_STARTED",
+        "user": null,
+        "createdAt": "2025-10-10T19:31:35.734Z",
+        "createdByUser": null,
+        "payload": null
+      },
+      {
+        "type": "INVESTIGATION_FINISHED",
+        "user": null,
+        "createdAt": "2025-10-10T19:37:01.888Z",
+        "createdByUser": null,
+        "payload": {
+          "summary": "Application already set as FP on sentinel by Sekar (sekar.b@guardz.info): changed the analyst verdict for usrabslftGlwf.dll from Undefined to False positive. Also validated both hash to be clean, closing as FP",
+          "verdict": "false-positive"
+        }
+      }
+    ],
+    "availableResponseTypes": [
+      "ISOLATE_DEVICE"
+    ],
+    "createdAt": "2025-10-10T19:31:04.098Z",
+    "updatedAt": "2025-10-10T19:37:02.092Z",
+    "closedAt": "2025-10-10T19:37:02.089Z",
+    "closedBy": null,
+    "verdict": "false-positive",
+    "closeReason": "Application already set as FP on sentinel by Sekar (sekar.b@guardz.info): changed the analyst verdict for usrabslftGlwf.dll from Undefined to False positive. Also validated both hash to be clean, closing as FP",
+    "incidentIoId": "01K77SNZ4WX1SB3V4WMGCQ9F69",
+    "aiInvestigationReportBlobName": null,
+    "user": null,
+    "device": {
+      "id": "2322749907889243641",
+      "hostname": "MYLGC6WFS3",
+      "agentType": "SENTINEL_ONE",
+      "serialNumber": "GC6WFS3",
+      "isManagedThirdPartyIntegration": true
+    },
+    "mdrStatus": "Investigation Finished",
+    "aiReportStatus": "NOT_AVAILABLE",
+    "aiReportBlobName": null
+  },
+  {
+    "id": "c4bbd255-a8e2-6007-81ff-4ab97c05a29e",
+    "type": "malware-detected",
+    "name": "Malware Detected",
+    "source": "S1",
+    "description": "Endpoint Protection incident: Malware detected",
+    "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+    "status": "closed",
+    "findings": [
+      {
+        "findingId": "1921ecba-ae33-572d-b733-e9666c14dbf7",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2322749907889243641",
+          "hostname": "MYLGC6WFS3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "GC6WFS3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-10T19:29:03.138Z",
+            "data": {
+              "sha1": "6c4ac445bbe45dd03d376659fe91ce9cb72e538e",
+              "filePath": "\\Device\\HarddiskVolume3\\ProgramData\\ProvidersMouse\\JbjectBrumework\\usrabslftGlwf.dll",
+              "threatId": "2322769846066996916",
+              "indicators": [
+                {
+                  "tactics": [],
+                  "category": "General",
+                  "description": "Detected by the Static Engine"
+                },
+                {
+                  "tactics": [
+                    {
+                      "name": "Defense Evasion",
+                      "links": [
+                        "https://attack.mitre.org/techniques/T1218/",
+                        "https://attack.mitre.org/techniques/T1202/"
+                      ],
+                      "source": "MITRE"
+                    }
+                  ],
+                  "category": "Evasion",
+                  "description": "Indirect command was executed"
+                }
+              ],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-10T19:29:03.135Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-10T19:29:03.138Z",
+              "detectionEngines": [
+                "On-Write Static AI"
+              ],
+              "originatorProcess": "svchost.exe",
+              "identificationType": "dynamic",
+              "threatIdentifiedAt": "2025-10-10T19:29:02.908Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          },
+          {
+            "eventType": "close",
+            "name": "not_mitigated",
+            "createdAt": "2025-10-10T19:35:34.777Z",
+            "data": {
+              "mitigations": [],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-10T19:35:36.894Z",
+        "createdAt": "2025-10-10T19:29:03.138Z",
+        "detectedAt": "2025-10-10T19:29:02.908Z"
+      }
+    ],
+    "responses": [],
+    "events": [],
+    "availableResponseTypes": [
+      "ISOLATE_DEVICE"
+    ],
+    "createdAt": "2025-10-10T19:31:03.228Z",
+    "updatedAt": "2025-10-13T19:02:08.354Z",
+    "closedAt": "2025-10-13T19:02:08.352Z",
+    "closedBy": {
+      "id": "06739ce4-cf4d-4192-b0ac-7f6a22459bc7",
+      "givenName": "Felipe de Jesus",
+      "familyName": "Carreón Pérez",
+      "displayName": "Felipe Carreón",
+      "isActive": true
+    },
+    "verdict": "false-positive",
+    "closeReason": null,
+    "incidentIoId": "01K77SP1SQ2G39WXV7JCBY0RPM",
+    "aiInvestigationReportBlobName": null,
+    "user": null,
+    "device": {
+      "id": "2322749907889243641",
+      "hostname": "MYLGC6WFS3",
+      "agentType": "SENTINEL_ONE",
+      "serialNumber": "GC6WFS3",
+      "isManagedThirdPartyIntegration": true
+    },
+    "mdrStatus": "New",
+    "aiReportStatus": "NOT_AVAILABLE",
+    "aiReportBlobName": null
+  },
+  {
+    "id": "87e3e457-6d56-13c9-6cba-843fbbb7a34f",
+    "type": "malware-detected",
+    "name": "Malware Detected",
+    "source": "S1",
+    "description": "Endpoint Protection incident: Malware detected",
+    "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+    "status": "closed",
+    "findings": [
+      {
+        "findingId": "0e03c05c-8f14-5945-9e4a-f9855437a192",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2321397949105025576",
+          "hostname": "MYL6351LY3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "6351LY3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-08T22:16:18.206Z",
+            "data": {
+              "sha1": "ec06f6c9a6bc61eaf7d28f1ca7c06fede43c9075",
+              "filePath": "\\Device\\HarddiskVolume3\\Netframework.4.5.10.5.1\\update.exe",
+              "threatId": "2321404474854852430",
+              "indicators": [],
+              "mitigations": [
+                {
+                  "action": "kill",
+                  "status": "success",
+                  "lastUpdate": "2025-10-08T22:20:16.682898Z",
+                  "mitigationEndedAt": "2025-10-08T22:20:16.667345Z",
+                  "mitigationStartedAt": "2025-10-08T22:20:16.667343Z"
+                },
+                {
+                  "action": "quarantine",
+                  "status": "success",
+                  "lastUpdate": "2025-10-08T22:20:17.030926Z",
+                  "mitigationEndedAt": "2025-10-08T22:20:16.909000Z",
+                  "mitigationStartedAt": "2025-10-08T22:20:16.909000Z"
+                }
+              ],
+              "threatStatus": "unresolved",
+              "analystVerdict": "true_positive",
+              "classification": "Malware",
+              "signerIdentity": "",
+              "threatSeverity": "Medium",
+              "threatUpdateAt": "2025-10-08T22:20:17.018Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-08T22:16:18.206Z",
+              "detectionEngines": [
+                "SentinelOne Cloud"
+              ],
+              "originatorProcess": null,
+              "identificationType": "static",
+              "threatIdentifiedAt": "2025-10-08T22:16:17.958Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          },
+          {
+            "eventType": "close",
+            "name": "mitigated",
+            "createdAt": "2025-10-08T22:25:30.238Z",
+            "data": {
+              "mitigations": [
+                {
+                  "action": "kill",
+                  "status": "success",
+                  "lastUpdate": "2025-10-08T22:20:16.682898Z",
+                  "mitigationEndedAt": "2025-10-08T22:20:16.667345Z",
+                  "mitigationStartedAt": "2025-10-08T22:20:16.667343Z"
+                },
+                {
+                  "action": "quarantine",
+                  "status": "success",
+                  "lastUpdate": "2025-10-08T22:20:17.030926Z",
+                  "mitigationEndedAt": "2025-10-08T22:20:16.909000Z",
+                  "mitigationStartedAt": "2025-10-08T22:20:16.909000Z"
+                }
+              ],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "mitigated"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-08T22:25:31.620Z",
+        "createdAt": "2025-10-08T22:16:18.206Z",
+        "detectedAt": "2025-10-08T22:16:17.958Z"
+      },
+      {
+        "findingId": "27559690-7e03-5fb6-bc26-aea7b9baa8bd",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2321397949105025576",
+          "hostname": "MYL6351LY3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "6351LY3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "close",
+            "name": "not_mitigated",
+            "createdAt": "2025-10-08T22:25:30.238Z",
+            "data": {
+              "mitigations": [],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated"
+            }
+          },
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-08T22:18:48.158Z",
+            "data": {
+              "sha1": "987ae8b6741df673b230df04e349228b06bf1207",
+              "filePath": "\\Device\\HarddiskVolume3\\Netframework.4.5.10.5.1\\verus-solver.exe",
+              "threatId": "2321405732735011564",
+              "indicators": [],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-08T22:18:48.155Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-08T22:18:48.158Z",
+              "detectionEngines": [
+                "SentinelOne Cloud"
+              ],
+              "originatorProcess": null,
+              "identificationType": "static",
+              "threatIdentifiedAt": "2025-10-08T22:18:47.908Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-08T22:25:31.603Z",
+        "createdAt": "2025-10-08T22:18:48.158Z",
+        "detectedAt": "2025-10-08T22:18:47.908Z"
+      },
+      {
+        "findingId": "3222c680-427a-5934-a8a9-40e030bc57ef",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2321397949105025576",
+          "hostname": "MYL6351LY3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "6351LY3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-08T22:17:18.590Z",
+            "data": {
+              "sha1": "cb4357229f6506557db0a10a15cc7b3bfda9987e",
+              "filePath": "\\Device\\HarddiskVolume3\\Netframework.4.5.10.5.1\\hellminer.exe",
+              "threatId": "2321404981392558280",
+              "indicators": [],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-08T22:17:18.588Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-08T22:17:18.590Z",
+              "detectionEngines": [
+                "SentinelOne Cloud"
+              ],
+              "originatorProcess": null,
+              "identificationType": "static",
+              "threatIdentifiedAt": "2025-10-08T22:17:18.336Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          },
+          {
+            "eventType": "close",
+            "name": "not_mitigated",
+            "createdAt": "2025-10-08T22:25:30.238Z",
+            "data": {
+              "mitigations": [],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-08T22:25:31.606Z",
+        "createdAt": "2025-10-08T22:17:18.590Z",
+        "detectedAt": "2025-10-08T22:17:18.336Z"
+      },
+      {
+        "findingId": "91a5f6dd-c574-517f-8ded-06c0489a84fb",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": null,
+        "device": {
+          "id": "2321397949105025576",
+          "hostname": "MYL6351LY3",
+          "agentType": "SENTINEL_ONE",
+          "serialNumber": "6351LY3",
+          "isManagedThirdPartyIntegration": true
+        },
+        "findingName": "Malware",
+        "findingType": "Malware",
+        "findingDescription": "Malicious software was detected on the system, which could compromise data or system integrity.",
+        "status": "closed",
+        "securityControl": "endpoint-protection",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "Malware",
+            "createdAt": "2025-10-08T22:15:18.352Z",
+            "data": {
+              "sha1": "52114269a5eb9853283a443541185f069383654f",
+              "filePath": "\\Device\\HarddiskVolume3\\Netframework.4.5.10.5.1\\Adobe Acrobat Pro\\crack.exe",
+              "threatId": "2321403972763108861",
+              "indicators": [],
+              "mitigations": [],
+              "threatStatus": "unresolved",
+              "analystVerdict": "undefined",
+              "classification": "Malware",
+              "signerIdentity": "",
+              "threatSeverity": "Critical",
+              "threatUpdateAt": "2025-10-08T22:15:18.346Z",
+              "confidenceLevel": "high",
+              "threatCreatedAt": "2025-10-08T22:15:18.352Z",
+              "detectionEngines": [
+                "SentinelOne Cloud"
+              ],
+              "originatorProcess": null,
+              "identificationType": "static",
+              "threatIdentifiedAt": "2025-10-08T22:15:18.033Z",
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated",
+              "endpointProtectionProvider": "sentinel-one"
+            }
+          },
+          {
+            "eventType": "close",
+            "name": "not_mitigated",
+            "createdAt": "2025-10-08T22:20:38.957Z",
+            "data": {
+              "mitigations": [],
+              "mitigatedPreemptively": false,
+              "threatMitigationStatus": "not_mitigated"
+            }
+          }
+        ],
+        "updatedAt": "2025-10-08T22:20:41.176Z",
+        "createdAt": "2025-10-08T22:15:18.352Z",
+        "detectedAt": "2025-10-08T22:15:18.033Z"
+      }
+    ],
+    "responses": [],
+    "events": [
+      {
+        "type": "INVESTIGATION_STARTED",
+        "user": null,
+        "createdAt": "2025-10-08T22:16:58.844Z",
+        "createdByUser": null,
+        "payload": null
+      },
+      {
+        "type": "INVESTIGATION_FINISHED",
+        "user": null,
+        "createdAt": "2025-10-08T22:22:31.417Z",
+        "createdByUser": null,
+        "payload": {
+          "summary": "File 52114269a5eb9853283a443541185f069383654f (hacktool: crack.exe) was killed and quarantined by S1.",
+          "verdict": "true-positive"
+        }
+      }
+    ],
+    "availableResponseTypes": [
+      "ISOLATE_DEVICE"
+    ],
+    "createdAt": "2025-10-08T22:15:32.461Z",
+    "updatedAt": "2025-10-09T15:42:51.732Z",
+    "closedAt": "2025-10-09T15:42:51.730Z",
+    "closedBy": {
+      "id": "06739ce4-cf4d-4192-b0ac-7f6a22459bc7",
+      "givenName": "Felipe de Jesus",
+      "familyName": "Carreón Pérez",
+      "displayName": "Felipe Carreón",
+      "isActive": true
+    },
+    "verdict": "true-positive",
+    "closeReason": null,
+    "incidentIoId": "01K72Y9NSZJ4XJYZP307C3P1R6",
+    "aiInvestigationReportBlobName": null,
+    "user": null,
+    "device": {
+      "id": "2321397949105025576",
+      "hostname": "MYL6351LY3",
+      "agentType": "SENTINEL_ONE",
+      "serialNumber": "6351LY3",
+      "isManagedThirdPartyIntegration": true
+    },
+    "mdrStatus": "Investigation Finished",
+    "aiReportStatus": "NOT_AVAILABLE",
+    "aiReportBlobName": null
+  },
+  {
+    "id": "c84e0c14-de4e-951c-fdfb-57520b647747",
+    "type": "microsoft-365-sharepoint-exfil-from-malicious-ip",
+    "name": "SharePoint File Exfiltration from Malicious Location",
+    "source": "ITDR_MS",
+    "description": "This incident identifies systematic file exfiltration from SharePoint Online by correlating bulk download activities with AbuseIPDB threat intelligence. The detection targets organized data theft campaigns characterized by automated tooling, multi-file downloads, and confirmed malicious infrastructure. The attack typically involves compromised SharePoint credentials followed by systematic bulk download of sensitive business documents from malicious IP addresses with confirmed reputation scores.",
+    "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+    "status": "closed",
+    "findings": [
+      {
+        "findingId": "90676c2ca5d83c69a16026bd4211fdaf",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": {
+          "id": "55c2ba0c-f069-446b-ade1-b51036972d98",
+          "givenName": "Armando",
+          "familyName": "Rodriguez",
+          "displayName": "Armando Rodriguez",
+          "email": "armando.rodriguez@amienergy.com",
+          "isActive": true
+        },
+        "device": null,
+        "findingName": "SharePoint File Exfiltration from Malicious Location",
+        "findingType": "M365SharePointExfilFromMaliciousIP",
+        "findingDescription": "This finding identifies systematic file exfiltration from SharePoint Online by correlating bulk download activities with AbuseIPDB threat intelligence. The detection targets organized data theft campaigns characterized by automated tooling, multi-file downloads, and confirmed malicious infrastructure. The attack typically involves compromised SharePoint credentials followed by systematic bulk download of sensitive business documents from malicious IP addresses with confirmed reputation scores.",
+        "status": "open",
+        "securityControl": "itdr",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "M365SharePointExfilFromMaliciousIP",
+            "createdAt": "2025-10-07T23:41:00.079Z",
+            "data": {
+              "user_id": "armando.rodriguez@amienergy.com",
+              "total_mb": 22.46,
+              "file_types": "pdf",
+              "operations": "FileDownloaded",
+              "unique_ips": 1,
+              "unique_files": 15,
+              "unique_sites": 1,
+              "malicious_ips": "149.40.56.10 (US)",
+              "accessed_sites": "https://aym17.sharepoint.com/sites/AMI_Energy/",
+              "first_activity": "2025-10-07T23:33:54Z",
+              "ip_domain_name": "datacamp.co.uk",
+              "ip_country_code": "US",
+              "largest_file_mb": 3.61,
+              "latest_activity": "2025-10-07T23:33:57Z",
+              "total_downloads": 15,
+              "downloaded_files": "AMI-RAM-CIV-C-407_1.pdf,AMI-RAM-CIV-C-403_1.pdf,AMI-RAM-ELE-L-041_1.pdf,AMI-RAM--ELE-L-038_1.pdf,AMI-RAM-ELE-L-040_1.pdf,AMI-RAM-ELE-L-053_1.pdf,AMI-RAM-TOP-E-001_1.pdf,AMI-RAM-CIV-C-406_1.pdf,AMI-RAM-ELE-L-051_1.pdf,AMI-RAM-CIV-C-402_1.pdf",
+              "ip_usage_category": "Data Center/Web Hosting/Transit",
+              "unique_extensions": 1,
+              "internal_min_score": 100,
+              "ip_last_reported_at": "2025-10-02T07:40:38Z",
+              "ip_reputation_score": 100,
+              "ip_total_reputation_reports": 2
+            }
+          }
+        ],
+        "updatedAt": "2025-10-07T23:41:00.079Z",
+        "createdAt": "2025-10-07T23:41:00.079Z",
+        "detectedAt": "2025-10-07T23:33:57.000Z"
+      },
+      {
+        "findingId": "94b31912084522dcd29d47180722f314",
+        "organizationId": "1296185d-366f-4cfe-b9cc-0b9091fc598e",
+        "user": {
+          "id": "55c2ba0c-f069-446b-ade1-b51036972d98",
+          "givenName": "Armando",
+          "familyName": "Rodriguez",
+          "displayName": "Armando Rodriguez",
+          "email": "armando.rodriguez@amienergy.com",
+          "isActive": true
+        },
+        "device": null,
+        "findingName": "Suspicious Logins from Different Locations",
+        "findingType": "SuspiciousLoginsFromDifferentLocations",
+        "findingDescription": "Detects user logins occurring from geographically distant locations within a short time frame, suggesting potential account compromise, credential theft, or session hijacking.",
+        "status": "open",
+        "securityControl": "itdr",
+        "events": [
+          {
+            "eventType": "create",
+            "name": "SuspiciousLoginsFromDifferentLocations",
+            "createdAt": "2025-10-08T00:59:00.140Z",
+            "data": {
+              "user_id": "armando.rodriguez@amienergy.com",
+              "device_os": "Windows10",
+              "created_at": "2025-10-08T00:48:27Z",
+              "current_ip": "92.119.177.24",
+              "operations": "UserLoggedIn",
+              "risk_level": "High",
+              "actor_email": "armando.rodriguez@amienergy.com",
+              "detected_at": "2025-10-08 00:59:00",
+              "previous_ip": "200.94.94.98",
+              "user_agents": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; WebView/3.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26100",
+              "total_locations": 3,
+              "minutes_since_last_login": 0
+            }
+          }
+        ],
+        "updatedAt": "2025-10-08T00:59:00.140Z",
+        "createdAt": "2025-10-08T00:59:00.140Z",
+        "detectedAt": "2025-10-08T00:48:27.000Z"
+      }
+    ],
+    "responses": [],
+    "events": [
+      {
+        "type": "INVESTIGATION_STARTED",
+        "user": null,
+        "createdAt": "2025-10-07T23:44:15.705Z",
+        "createdByUser": null,
+        "payload": null
+      },
+      {
+        "type": "INVESTIGATION_FINISHED",
+        "user": null,
+        "createdAt": "2025-10-08T02:20:50.962Z",
+        "createdByUser": null,
+        "payload": {
+          "summary": "The user Armando Rodriguez (armando.rodriguez@amienergy.com) was observed performing SharePoint activity from IP address 149.40.56.10, associated with Surfshark VPN. This IP is currently flagged as malicious, which is common for VPN services. During this session, the user downloaded 15 PDF documents totaling 22.46 MB from SharePoint. Based on the file names, the documents appear to contain technical documentation and diagrams related to an energy company.",
+          "verdict": "true-positive"
+        }
+      }
+    ],
+    "availableResponseTypes": [
+      "SUSPEND_USER"
+    ],
+    "createdAt": "2025-10-07T23:42:22.973Z",
+    "updatedAt": "2025-10-08T02:27:41.252Z",
+    "closedAt": "2025-10-08T02:27:41.251Z",
+    "closedBy": {
+      "id": "06739ce4-cf4d-4192-b0ac-7f6a22459bc7",
+      "givenName": "Felipe de Jesus",
+      "familyName": "Carreón Pérez",
+      "displayName": "Felipe Carreón",
+      "isActive": true
+    },
+    "verdict": "true-positive",
+    "closeReason": null,
+    "incidentIoId": "01K70GVZ65PEGTG5DTB1ZRPVPA",
+    "aiInvestigationReportBlobName": "c84e0c14-de4e-951c-fdfb-57520b647747.md",
+    "user": {
+      "id": "55c2ba0c-f069-446b-ade1-b51036972d98",
+      "givenName": "Armando",
+      "familyName": "Rodriguez",
+      "displayName": "Armando Rodriguez",
+      "email": "armando.rodriguez@amienergy.com",
+      "isActive": true
+    },
+    "device": null,
+    "mdrStatus": "Investigation Finished",
+    "aiReportStatus": "READY",
+    "aiReportBlobName": "customer-ai-analysis/1296185d-366f-4cfe-b9cc-0b9091fc598e/c84e0c14-de4e-951c-fdfb-57520b647747.json"
+  }
